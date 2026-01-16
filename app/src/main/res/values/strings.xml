@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">WeCareApp</string>
+    <string name="title_activity_maps">Map</string>
+    <string name="title_activity_maps2">Map</string>
+    <string name="title_activity_maps_route">Map</string>
+    <string name="title_activity_nagivation">NagivationActivity</string>
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <string name="action_settings">Settings</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">WeCare App is a mobile application which offers real-time geolocation tracking to the students. </string>
+    <string name="title_activity_route_map">Map</string>
+    <string name="instruction1">You are about to set expected route of your current child, Please follow few steps  to complete the process.</string>
+    <string name="instruction2">Your parent is about to set your tracking location. Please follow the steps to complete the process.</string>
+
+    <string name="title_activity_user_location_add_new_map">Map</string>
+    <string name="title_activity_user_location_history_map">Map</string>
+    <string name="title_activity_maps_route1">Map</string>
+
+    <string name="test1">Test 1</string>
+    <string name="test2">Test 2</string>
+    <string name="test3">Test 3</string>
+    <string name="cancel">CANCEL</string>
+    <string name="title_activity_maps_hospital">Map</string>
+    <string name="title_activity_maps3">Map</string>
+</resources>

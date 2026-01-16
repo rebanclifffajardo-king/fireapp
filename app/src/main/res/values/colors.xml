@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#0B5966</color>
+    <color name="colorPrimary1">#08788b</color>
+    <color name="colorPrimaryDark">#0B5966</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="grayColor">#c2c2c2</color>
+    <color name="grayColor1">#a4a1a1</color>
+    <color name="colorwhite">#ffffff</color>
+    <color name="green">#0cb653</color>
+    <color name="transparent">#00ffffff</color>
+</resources>

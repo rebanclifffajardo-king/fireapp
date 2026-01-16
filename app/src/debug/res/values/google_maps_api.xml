@@ -1,0 +1,29 @@
+<resources>
+    <!--
+    TODO: Before you run your application, you need a Google Maps API key.
+
+    To get one, follow this link, follow the directions and press "Create" at the end:
+
+    https://console.developers.google.com/flows/enableapi?apiid=maps_android_backend&keyType=CLIENT_SIDE_ANDROID&r=08:03:6F:8F:5D:A2:6D:99:E7:D3:6E:59:C9:79:E5:C0:CE:A4:B5:36%3Bcom.example.fireapp.fireapp
+
+    You can also add your credentials to an existing key, using these values:
+
+    Package name:
+    08:03:6F:8F:5D:A2:6D:99:E7:D3:6E:59:C9:79:E5:C0:CE:A4:B5:36
+
+    SHA-1 certificate fingerprint:
+    08:03:6F:8F:5D:A2:6D:99:E7:D3:6E:59:C9:79:E5:C0:CE:A4:B5:36
+
+    Alternatively, follow the directions here:
+    https://developers.google.com/maps/documentation/android/start#get-key
+
+    Once you have your key (it starts with "AIza"), replace the "google_maps_key"
+    string in this file.
+    AIzaSyBQxQXjsfmLjqYnuZGKP9aZK8YT6ne_KcY
+
+    AIzaSyD9jW-nY_Ga31WwdtqZBFEjsUuLSUFYtFE
+
+    AIzaSyBLEPBRfw7sMb73Mr88L91Jqh3tuE4mKsE
+    -->
+    <string name="google_maps_key" templateMergeStrategy="preserve" translatable="false">AIzaSyD9jW-nY_Ga31WwdtqZBFEjsUuLSUFYtFE</string>
+</resources>

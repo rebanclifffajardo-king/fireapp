@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.fireapp.fireapp">
+
+    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.DISABLE_KEYGUARD" />
+
+    <!--
+         The ACCESS_COARSE/FINE_LOCATION permissions are not required to use
+         Google Maps Android API v2, but you must specify either coarse or fine
+         location permissions for the 'MyLocation' functionality. 
+    -->
+    <application
+        android:name=".FireApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name=".MainActivity" />
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".ChatroomActivity" />
+        <activity android:name=".Chat_Room" />
+        <activity android:name=".PostActivity" />
+        <activity
+            android:name="com.theartofdev.edmodo.cropper.CropImageActivity"
+            android:theme="@style/Base.Theme.AppCompat" /> <!-- optional (needed if default theme has no action bar) -->
+        <activity android:name=".PostActivity1" />
+        <activity android:name=".Register" />
+        <activity
+            android:name=".LoginForm"
+            android:label="WeCareApp"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity android:name=".SetupActivity" />
+        <activity android:name=".BlogSingleActivity" />
+        <!--
+             The API key for Google Maps-based APIs is defined as a string resource.
+             (See the file "res/values/google_maps_api.xml").
+             Note that the API key is linked to the encryption key used to sign the APK.
+             You need a different API key for each encryption key, including the release key that is used to
+             sign the APK for publishing.
+             You can define the keys for the debug and release targets in src/debug/ and src/release/. 
+        -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/google_maps_key" />
+
+        <activity android:name=".MapsActivity" />
+        <activity android:name=".Main2Activity" />
+        <activity android:name=".MapsActivity2" />
+        <activity android:name=".SearchActivity" />
+        <activity android:name=".ChatActivity" />
+        <activity
+            android:name=".MapsActivityRoute"
+            android:label="@string/title_activity_maps_route" />
+        <activity
+            android:name=".NagivationActivity"
+            android:label="@string/title_activity_nagivation"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity android:name=".UserProfileActivity" />
+        <activity android:name=".RegisterParentActivity" />
+        <activity android:name=".RegisterTeacherActivity" />
+        <activity android:name=".RegisterStudentActivity" />
+        <activity android:name=".RegisterChoice" />
+        <activity android:name=".MyChildrenActivity" />
+        <activity android:name=".AllStudentActivity" />
+        <activity android:name=".MyTeacherActivity" />
+        <activity android:name=".AllTeacherActivity" />
+        <activity android:name=".UserProfileActivityTeacher" />
+        <activity
+            android:name=".RouteMapActivity"
+            android:label="@string/title_activity_route_map" />
+        <activity android:name=".UserLocationActivity" />
+        <activity android:name=".UserLocationAddNewActivity" />
+        <activity android:name=".ForCoderOnly" />
+        <activity
+            android:name=".UserLocationAddNewMapActivity"
+            android:label="@string/title_activity_user_location_add_new_map" />
+        <activity
+            android:name=".UserLocationHistoryMapActivity"
+            android:label="@string/title_activity_user_location_history_map" />
+        <activity android:name=".StudentConnectParentActivity" />
+        <activity android:name=".UserUpdate" />
+        <activity android:name=".Timeline" />
+        <activity android:name=".TeacherGroupChatMain" />
+        <activity android:name=".TeacherGroupchatMainAdd" />
+        <activity android:name=".TeacherGroupChatMessages" />
+        <activity android:name=".ParentGroupChatMain" />
+        <activity android:name=".ParentGroupChatMessages" />
+        <activity android:name=".MapsActivitySched" />
+        <activity
+            android:name=".MapsActivityRoute1"
+            android:label="@string/title_activity_maps_route1" />
+        <activity android:name=".ForCoderOnly1" />
+        <activity android:name=".ChatMembersActivity" />
+        <activity android:name=".AllParentActivity" />
+        <activity android:name=".MapsActivitySched1" />
+        <activity android:name=".SchedHistoryLogActivity" />
+        <activity
+            android:name=".Dialog"
+            android:label=""
+            android:theme="@android:style/Theme.Dialog" />
+        <activity
+            android:name=".MapsHospital"
+            android:label="@string/title_activity_maps_hospital" />
+        <activity
+            android:name=".MapsActivity3"
+            android:label="@string/title_activity_maps3" />
+        <activity android:name=".MyAccount" />
+        <activity android:name=".MyAccountStudent" />
+        <activity android:name=".MyAccountTeacher" />
+        <activity
+            android:name=".Splash"
+            android:label="WeCareApp"
+            android:theme="@style/AppTheme.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".StudentTrackSched"></activity>
+        <activity android:name=".AllStudent1"></activity>
+    </application>
+
+</manifest>

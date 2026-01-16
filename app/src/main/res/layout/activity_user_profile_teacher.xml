@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.example.fireapp.fireapp.UserProfileActivityTeacher">
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="15dp">
+
+        <ImageView
+            android:id="@+id/imageViewUserProfileT"
+            android:layout_width="150dp"
+            android:layout_height="163dp"
+            app:srcCompat="@drawable/user_avatar" />
+
+        <TextView
+            android:id="@+id/txtAccNameT"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingBottom="10dp"
+            android:text="Teacher 1"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/btnAddTeacherT"
+            android:layout_width="match_parent"
+            android:layout_height="34dp"
+            android:background="@drawable/bluebutton_bg"
+            android:text="Add this Teacher"
+            android:textColor="@color/colorwhite" />
+
+        <TextView
+            android:id="@+id/txtAccSchoolT"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_below="@+id/textView4"
+            android:layout_marginBottom="20dp"
+            android:layout_marginTop="20dp"
+            android:paddingBottom="10dp"
+            android:text="Studied at University of Southeastern Philippines" />
+
+        <android.support.v7.widget.CardView
+            android:id="@+id/cardViewUserT"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:id="@+id/layoutChoiceT"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/linearLayout"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnViewT"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:background="@drawable/transparentbutton_bg"
+
+                    android:text="View Timeline" />
+            </LinearLayout>
+        </android.support.v7.widget.CardView>
+
+    </LinearLayout>
+
+</RelativeLayout>

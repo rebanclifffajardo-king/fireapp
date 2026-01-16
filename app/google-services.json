@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "467036440429",
+    "firebase_url": "https://fireapp-a2758.firebaseio.com",
+    "project_id": "fireapp-a2758",
+    "storage_bucket": "fireapp-a2758.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:467036440429:android:878a26cde98107cd",
+        "android_client_info": {
+          "package_name": "com.example.fireapp.fireapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "467036440429-v98bbala3hde87k80inn75ggjo0vgrkb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fireapp.fireapp",
+            "certificate_hash": "08036f8f5da26d99e7d36e59c979e5c0cea4b536"
+          }
+        },
+        {
+          "client_id": "467036440429-h584l9purc6lg67buj0cvh9t2mv5n3uo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1zdc9dOt3kCzVtz1WUgjRcdyfaOibhGo"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "467036440429-h584l9purc6lg67buj0cvh9t2mv5n3uo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

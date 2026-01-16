@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_update"
+            android:icon="@drawable/ic_notif"
+            app:actionViewClass="android.widget.TextView"
+            android:title="Location Update" />
+        <item
+            android:id="@+id/nav_mylocation"
+            android:icon="@drawable/ic_globe"
+            android:title="My Location" />
+        <item
+            android:id="@+id/nav_student"
+            android:icon="@drawable/ic_location"
+            android:title="Connect to Parent" />
+        <item
+            android:id="@+id/nav_child"
+            android:icon="@drawable/ic_children"
+            android:title="My Children" />
+        <item
+            android:id="@+id/nav_teacher"
+            android:icon="@drawable/ic_group"
+            android:title="Teachers" />
+        <item
+            android:id="@+id/nav_chat"
+            android:icon="@drawable/ic_chat"
+            android:title="Chat" />
+        <item
+            android:id="@+id/nav_teacherchat"
+            android:icon="@drawable/ic_gchat"
+            android:title="Group Chat" />
+        <item
+            android:id="@+id/nav_parentchat"
+            android:icon="@drawable/ic_gchat"
+            android:title="Group Chat" />
+        <item
+            android:id="@+id/nav_manage"
+            android:icon="@drawable/ic_announcement"
+            android:title="Announcements" />
+    </group>
+
+    <item android:title="Settings">
+        <menu>
+            <item
+                android:id="@+id/nav_myaccount"
+                android:icon="@drawable/ic_myaccount"
+                android:title="My Account" />
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="Logout" />
+            <item
+                android:id="@+id/nav_exit"
+                android:icon="@drawable/ic_exit"
+                android:title="Exit" />
+        </menu>
+    </item>
+
+</menu>

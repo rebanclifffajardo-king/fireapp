@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_add"
+        android:icon="@drawable/ic_add"
+        android:title="Add Post"
+        app:showAsAction="always" />
+<!--
+    <item android:id="@+id/action_map"
+        android:title="My Location"
+        app:ShowAsAction="never" />
+    <item android:id="@+id/action_child"
+        android:title="Search Map"
+        app:ShowAsAction="never" />
+    <item android:id="@+id/action_track"
+        android:title="Track Location"
+        app:ShowAsAction="never" />
+    <item android:id="@+id/action_chat"
+        android:title="Chat"
+        app:ShowAsAction="never" />
+    <item android:id="@+id/action_logout"
+        android:title="Logout"
+        app:ShowAsAction="never" />
+        -->
+</menu>
